@@ -613,7 +613,7 @@
       "title": "Site Reliability Engineer - Core",
       "comp": "Blockchain.com",
       "date": "2026-11-26",
-      "score": 3,
+      "score": 2,
       "primera_vista": "2026-09-30"
     },
     "https://ar.linkedin.com/jobs/view/support-engineer-at-ciklum-4470969214": {
@@ -1362,7 +1362,7 @@
       "title": "Software Support Analyst II",
       "comp": "NCR Atleos",
       "date": "2026-11-30",
-      "score": 6,
+      "score": 5,
       "primera_vista": "2026-09-30"
     },
     "https://ar.linkedin.com/jobs/view/platform-software-engineer-at-brivo-4471935458": {
@@ -1536,8 +1536,8 @@
     "https://ar.linkedin.com/jobs/view/site-reliability-engineering-engineer-ii-at-medallia-4472888345": {
       "title": "Site Reliability Engineering, Engineer II",
       "comp": "Medallia",
-      "date": "2026-11-27",
-      "score": 2,
+      "date": "2026-12-01",
+      "score": 4,
       "primera_vista": "2026-10-02"
     },
     "https://ar.linkedin.com/jobs/view/azure-devops-engineer-at-jbk-argentina-4472802465": {
@@ -3525,7 +3525,7 @@
       "title": "DevOps Engineer",
       "comp": "Accenture Argentina",
       "date": "2026-11-30",
-      "score": 7,
+      "score": 6,
       "primera_vista": "2026-10-23"
     },
     "https://ar.linkedin.com/jobs/view/backend-software-engineer-devops-at-avature-4482861743": {
@@ -4960,7 +4960,7 @@
       "title": "Analista de Client Service (atención a bancos)",
       "comp": "Fiserv",
       "date": "2026-11-28",
-      "score": 1,
+      "score": 0,
       "primera_vista": "2026-11-07"
     },
     "https://ar.linkedin.com/jobs/view/backend-developer-at-mendel-4486917754": {
@@ -4974,7 +4974,7 @@
       "title": "Analista de Soporte Técnico / Helpdesk (Nivel 1 y 2 - Junior)",
       "comp": "Randstad Argentina",
       "date": "2026-11-30",
-      "score": 11,
+      "score": 10,
       "primera_vista": "2026-11-07"
     },
     "https://ar.linkedin.com/jobs/view/pasant%C3%ADa-project-management-office-substations-at-siemens-energy-4487356647": {
@@ -5099,8 +5099,8 @@
     "https://ar.linkedin.com/jobs/view/junior-software-engineer-with-accounting-experience-argentina-at-sezzle-4487938682": {
       "title": "Junior Software Engineer with Accounting Experience (Argentina)",
       "comp": "Sezzle",
-      "date": "2026-11-09",
-      "score": 5,
+      "date": "2026-12-01",
+      "score": 7,
       "primera_vista": "2026-11-15"
     },
     "https://ar.linkedin.com/jobs/view/software-engineer-platform-experience-at-siena-ai-4488010636": {
@@ -7263,7 +7263,7 @@
       "title": "DevOps Engineer",
       "comp": "Fluent Trade Technologies",
       "date": "2026-11-26",
-      "score": 3,
+      "score": 2,
       "primera_vista": "2026-11-29"
     },
     "https://ar.linkedin.com/jobs/view/it-desktop-support-engineer-campana-at-trafigura-4494223447": {
@@ -7349,6 +7349,76 @@
       "date": "2026-11-30",
       "score": 7,
       "primera_vista": "2026-12-01"
+    },
+    "https://ar.linkedin.com/jobs/view/devops-engineer-at-skydropx-latam-4496583290": {
+      "title": "DevOps Engineer",
+      "comp": "Skydropx LATAM",
+      "date": "2026-12-01",
+      "score": 4,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/devops-engineer-remote-latin-america-at-bluelight-4497049820": {
+      "title": "DevOps Engineer - Remote, Latin America",
+      "comp": "Bluelight",
+      "date": "2026-12-01",
+      "score": 4,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/service-desk-agent-portuguese-at-cognizant-4496668766": {
+      "title": "Service Desk Agent (PORTUGUESE)",
+      "comp": "Cognizant",
+      "date": "2026-12-01",
+      "score": 9,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/support-analyst-at-infracommerce-latam-4494896900": {
+      "title": "Support Analyst",
+      "comp": "Infracommerce Latam",
+      "date": "2026-12-01",
+      "score": 6,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/digital-qa-analyst-at-wpp-production-4497219261": {
+      "title": "Digital QA Analyst",
+      "comp": "WPP Production",
+      "date": "2026-12-01",
+      "score": 6,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/manual-qa-analyst-webrtc-postman-remote-work-ref%23311768-at-bairesdev-4497009729": {
+      "title": "Manual QA Analyst (WebRTC & Postman) - Remote Work | REF#311768",
+      "comp": "BairesDev",
+      "date": "2026-12-01",
+      "score": 6,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/qa-engineer-automation-manual-testing-at-bridgenext-4496627447": {
+      "title": "QA Engineer (Automation/Manual Testing)",
+      "comp": "Bridgenext",
+      "date": "2026-12-01",
+      "score": 6,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/manual-qa-analyst-shopify-remote-work-at-bairesdev-4496651890": {
+      "title": "Manual QA Analyst (Shopify) - Remote Work",
+      "comp": "BairesDev",
+      "date": "2026-12-01",
+      "score": 6,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/linux-support-engineer-l1%E2%80%93l3-at-mps-group-llc-4495124504": {
+      "title": "Linux Support Engineer (L1–L3)",
+      "comp": "MPS Group LLC",
+      "date": "2026-12-02",
+      "score": 9,
+      "primera_vista": "2026-12-02"
+    },
+    "https://ar.linkedin.com/jobs/view/junior-noc-engineer-at-trinetix-4496754269": {
+      "title": "Junior NOC Engineer",
+      "comp": "Trinetix",
+      "date": "2026-12-01",
+      "score": 11,
+      "primera_vista": "2026-12-02"
     }
   },
   "postuladas": {
