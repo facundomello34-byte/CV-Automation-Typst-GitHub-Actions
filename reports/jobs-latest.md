@@ -1,4 +1,4 @@
-# 🔍 Búsqueda laboral — 2026-12-05
+# 🔍 Búsqueda laboral — 2026-12-06
 
 _DevOps Jr / Cloud / SRE / Soporte IT · Argentina · últimos 7 días_
 
@@ -24,62 +24,28 @@ _DevOps Jr / Cloud / SRE / Soporte IT · Argentina · últimos 7 días_
   https://ar.linkedin.com/jobs/view/devops-engineer-at-skydropx-latam-4496583290
 - **Analista DevOps** — Grupo ST ·  · _2026-11-30_  
   https://ar.linkedin.com/jobs/view/analista-devops-at-grupo-st-4496152561
-- **Help Desk Representative l** — NCR Atleos ·  · _2026-12-04_  
-  https://ar.linkedin.com/jobs/view/help-desk-representative-l-at-ncr-atleos-4497573763
-- **IT Specialist** — Adistec ·  · _2026-12-04_  
-  https://ar.linkedin.com/jobs/view/it-specialist-at-adistec-4497578510
+- **Technical Support** — Sandvik ·  · _2026-12-05_  
+  https://ar.linkedin.com/jobs/view/technical-support-at-sandvik-4485853421
+- **Onboarding & Digital Experience Analyst** — Merck Life Science ·  · _2026-12-05_  
+  https://ar.linkedin.com/jobs/view/onboarding-digital-experience-analyst-at-merck-life-science-4490789412
+- **Sr Systems Technologist I - Buenos Aires** — Motorola Solutions ·  · _2026-12-04_  
+  https://ar.linkedin.com/jobs/view/sr-systems-technologist-i-buenos-aires-at-motorola-solutions-4474505621
 - **Help Desk Analyst** — Avature ·  · _2026-12-03_  
   https://ar.linkedin.com/jobs/view/help-desk-analyst-at-avature-4498249016
-- **ROSARIO | Help Desk** — Grupo Quijada ·  · _2026-12-03_  
-  https://ar.linkedin.com/jobs/view/rosario-help-desk-at-grupo-quijada-4497312879
+- **Help Desk** — Meitner Energy ·  · _2026-12-03_  
+  https://ar.linkedin.com/jobs/view/help-desk-at-meitner-energy-4497309305
+- **Command Center Analyst** — Cognizant ·  · _2026-12-02_  
+  https://ar.linkedin.com/jobs/view/command-center-analyst-at-cognizant-4496965595
 - **Service Desk Agent (PORTUGUESE)** — Cognizant ·  · _2026-12-01_  
   https://ar.linkedin.com/jobs/view/service-desk-agent-portuguese-at-cognizant-4496677336
 - **Support Analyst** — Infracommerce Latam ·  · _2026-12-01_  
   https://ar.linkedin.com/jobs/view/support-analyst-at-infracommerce-latam-4494896900
 - **FPO Reporting STAFF - EY Global Delivery Services** — EY ·  · _2026-12-01_  
   https://ar.linkedin.com/jobs/view/fpo-reporting-staff-ey-global-delivery-services-at-ey-4496647715
-- **Software Support Specialist with Spanish/Portuguese - LATAM** — Acronis ·  · _2026-12-01_  
-  https://ar.linkedin.com/jobs/view/software-support-specialist-with-spanish-portuguese-latam-at-acronis-4489171754
-- **Analista de Soporte Técnico / Helpdesk (Nivel 1 y 2 - Junior)** — Randstad Argentina ·  · _2026-11-30_  
-  https://ar.linkedin.com/jobs/view/analista-de-soporte-t%C3%A9cnico-helpdesk-nivel-1-y-2-junior-at-randstad-argentina-4486295080
-- **Product Operation Assistant – Junior** — Experis Argentina ·  · _2026-11-30_  
-  https://ar.linkedin.com/jobs/view/product-operation-assistant-%E2%80%93-junior-at-experis-argentina-4496505880
-- **Technical Support** — Sandvik ·  · _2026-12-05_  
-  https://ar.linkedin.com/jobs/view/technical-support-at-sandvik-4485853421
-- **Sr Systems Technologist I - Buenos Aires** — Motorola Solutions ·  · _2026-12-04_  
-  https://ar.linkedin.com/jobs/view/sr-systems-technologist-i-buenos-aires-at-motorola-solutions-4474505621
-- **Help Desk** — Meitner Energy ·  · _2026-12-03_  
-  https://ar.linkedin.com/jobs/view/help-desk-at-meitner-energy-4497309305
-- **Command Center Analyst** — Cognizant ·  · _2026-12-02_  
-  https://ar.linkedin.com/jobs/view/command-center-analyst-at-cognizant-4496965595
 - **Nearshore Saviynt Analyst** — Accenture Argentina ·  · _2026-11-30_  
   https://ar.linkedin.com/jobs/view/nearshore-saviynt-analyst-at-accenture-argentina-4486969009
-- **Soporte Técnico IT Ssr** — Empleos IT ·  · _2026-11-28_  
-  https://ar.linkedin.com/jobs/view/soporte-t%C3%A9cnico-it-ssr-at-empleos-it-4496051272
-- **Product Support Specialist** — Abacum ·  · _2026-12-02_  
-  https://ar.linkedin.com/jobs/view/product-support-specialist-at-abacum-4496941928
-- **Customer Support Coach** — Cloudbeds ·  · _2026-12-02_  
-  https://ar.linkedin.com/jobs/view/customer-support-coach-at-cloudbeds-4482051620
-- **Service Desk Agent (PORTUGUESE)** — Cognizant ·  · _2026-12-01_  
-  https://ar.linkedin.com/jobs/view/service-desk-agent-portuguese-at-cognizant-4496668766
-- **Soporte Técnico 2 - Fatima Pilar** — Recursos Humanos Especializados - RHE Consultora ·  · _2026-11-30_  
-  https://ar.linkedin.com/jobs/view/soporte-t%C3%A9cnico-2-fatima-pilar-at-recursos-humanos-especializados-rhe-consultora-4494546309
-- **Analista Funcional IT S.Sr / Sr | Proyectos 2027** — DirMOD ·  · _2026-12-05_  
-  https://ar.linkedin.com/jobs/view/analista-funcional-it-s-sr-sr-proyectos-2027-at-dirmod-4498857591
-- **Dynamics 365 Admin Support Role** — Software Mind Americas ·  · _2026-12-05_  
-  https://ar.linkedin.com/jobs/view/dynamics-365-admin-support-role-at-software-mind-americas-4498838411
-- **Senior IT Systems Engineer, Collaboration Tools (Google Workspace)** — Medallia ·  · _2026-12-04_  
-  https://ar.linkedin.com/jobs/view/senior-it-systems-engineer-collaboration-tools-google-workspace-at-medallia-4473391518
-- **Backend Developer** — Mendel ·  · _2026-12-04_  
-  https://ar.linkedin.com/jobs/view/backend-developer-at-mendel-4497395979
-- **Guest Relations Manager - NH Buenos Aires City - Buenos Aires** — Minor Hotels Europe and Americas ·  · _2026-12-04_  
-  https://ar.linkedin.com/jobs/view/guest-relations-manager-nh-buenos-aires-city-buenos-aires-at-minor-hotels-europe-and-americas-4498563544
-- **Backend Engineer – AI** — Mendel ·  · _2026-12-03_  
-  https://ar.linkedin.com/jobs/view/backend-engineer-%E2%80%93-ai-at-mendel-4497343598
-- **Analista Técnico Senior (Sr)** — Main Clue ·  · _2026-12-02_  
-  https://ar.linkedin.com/jobs/view/analista-t%C3%A9cnico-senior-sr-at-main-clue-4497807041
-- **Auxiliar en Planificación Logística E-commerce** — MAMAN ·  · _2026-11-30_  
-  https://ar.linkedin.com/jobs/view/auxiliar-en-planificaci%C3%B3n-log%C3%ADstica-e-commerce-at-maman-4494560915
+- **Analista QA Atomatización Fintech** — Claro Argentina ·  · _2026-12-06_  
+  https://ar.linkedin.com/jobs/view/analista-qa-atomatizaci%C3%B3n-fintech-at-claro-argentina-4465113038
 - **QA Analyst Jr - 13 a 22 hs** — MRM ·  · _2026-12-04_  
   https://ar.linkedin.com/jobs/view/qa-analyst-jr-13-a-22-hs-at-mrm-4465309976
 - **Técnico Jr de Calidad Ingeniería** — Bidcom ·  · _2026-12-03_  
@@ -98,8 +64,6 @@ _DevOps Jr / Cloud / SRE / Soporte IT · Argentina · últimos 7 días_
   https://ar.linkedin.com/jobs/view/qa-engineer-automation-manual-testing-at-bridgenext-4496627447
 - **Manual QA Analyst (Shopify) - Remote Work** — BairesDev ·  · _2026-12-01_  
   https://ar.linkedin.com/jobs/view/manual-qa-analyst-shopify-remote-work-at-bairesdev-4496651890
-- **AI Red Team Tester** — Alignerr ·  · _2026-12-01_  
-  https://ar.linkedin.com/jobs/view/ai-red-team-tester-at-alignerr-4496588060
 - **Analista de Calidad (Esteban Echeverria) - Programa JP Molinos** — Inspired Way ·  · _2026-12-05_  
   https://ar.linkedin.com/jobs/view/analista-de-calidad-esteban-echeverria-programa-jp-molinos-at-inspired-way-4498857580
 - **Analista Garantía de Calidad Eventual-Jr** — mAbxience ·  · _2026-12-03_  
@@ -116,9 +80,29 @@ _DevOps Jr / Cloud / SRE / Soporte IT · Argentina · últimos 7 días_
   https://ar.linkedin.com/jobs/view/analista-de-garant%C3%ADa-de-calidad-at-fresenius-kabi-argentina-4494558681
 - **Quality Analyst** — ChampionX ·  · _2026-11-30_  
   https://ar.linkedin.com/jobs/view/quality-analyst-at-championx-4494561444
-- **Junior NOC Engineer** — Trinetix ·  · _2026-12-01_  
-  https://ar.linkedin.com/jobs/view/junior-noc-engineer-at-trinetix-4496754269
+- **Help Desk Representative l** — NCR Atleos ·  · _2026-12-04_  
+  https://ar.linkedin.com/jobs/view/help-desk-representative-l-at-ncr-atleos-4497573763
+- **IT Specialist** — Adistec ·  · _2026-12-04_  
+  https://ar.linkedin.com/jobs/view/it-specialist-at-adistec-4497578510
+- **Analista de Soporte Técnico / Helpdesk (Nivel 1 y 2 - Junior)** — Randstad Argentina ·  · _2026-11-30_  
+  https://ar.linkedin.com/jobs/view/analista-de-soporte-t%C3%A9cnico-helpdesk-nivel-1-y-2-junior-at-randstad-argentina-4486295080
+- **Product Operation Assistant – Junior** — Experis Argentina ·  · _2026-11-30_  
+  https://ar.linkedin.com/jobs/view/product-operation-assistant-%E2%80%93-junior-at-experis-argentina-4496505880
 - **Business Intelligence Analyst Jr** — Epson Latinoamérica ·  · _2026-11-30_  
   https://ar.linkedin.com/jobs/view/business-intelligence-analyst-jr-at-epson-latinoam%C3%A9rica-4496516455
 - **Digital Marketing Graduate Associate** — Brainlabs ·  · _2026-11-30_  
   https://ar.linkedin.com/jobs/view/digital-marketing-graduate-associate-at-brainlabs-4484386920
+- **Analista de Seguridad Informática SSR** — Exolgan Container Terminal ·  · _2026-11-30_  
+  https://ar.linkedin.com/jobs/view/analista-de-seguridad-inform%C3%A1tica-ssr-at-exolgan-container-terminal-4495927869
+- **Networker Ssr/Jr** — GenIT ·  · _2026-12-03_  
+  https://ar.linkedin.com/jobs/view/networker-ssr-jr-at-genit-4495729583
+- **Consultor SAP FICO (Soporte y Mantenimiento)** — SEIDOR ·  · _2026-12-03_  
+  https://ar.linkedin.com/jobs/view/consultor-sap-fico-soporte-y-mantenimiento-at-seidor-4496939443
+- **Administrador de Redes y Servidores** — Compra Gamer ·  · _2026-12-02_  
+  https://ar.linkedin.com/jobs/view/administrador-de-redes-y-servidores-at-compra-gamer-4495434704
+- **Linux Support Engineer (L1–L3)** — MPS Group LLC ·  · _2026-12-02_  
+  https://ar.linkedin.com/jobs/view/linux-support-engineer-l1%E2%80%93l3-at-mps-group-llc-4495124504
+- **SAP Basis Administrator** — Accenture Argentina ·  · _2026-11-30_  
+  https://ar.linkedin.com/jobs/view/sap-basis-administrator-at-accenture-argentina-4461924243
+- **Soporte Técnico 2 - Fatima Pilar** — Recursos Humanos Especializados - RHE Consultora ·  · _2026-11-30_  
+  https://ar.linkedin.com/jobs/view/soporte-t%C3%A9cnico-2-fatima-pilar-at-recursos-humanos-especializados-rhe-consultora-4494546309
