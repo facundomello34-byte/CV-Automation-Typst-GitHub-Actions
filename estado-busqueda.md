@@ -203,6 +203,21 @@ Las 19 de la lista del 30/09 y las 18 del 31/10 quedaron en ⏳ y nunca se envia
 > "Disponibilidad inmediata. Además de estudiar la Tecnicatura en Desarrollo de Software, actualmente trabajo en COTO Digital, por lo que puedo coordinar la fecha de ingreso avisando con la anticipación que corresponda a mi empleador. Me adapto a los horarios que necesite la empresa."
 > (Corta: "Disponibilidad inmediata. Puedo coordinar el ingreso con mi empleador actual y adaptarme al horario.")
 
+**"Háblanos sobre ti y tu trayectoria"** (pregunta abierta de Indeed Apply, puestos de QA/soporte):
+
+> "Soy estudiante de la Tecnicatura Universitaria en Desarrollo de Software en UADE, con promedio 8.67, y estoy buscando mi primer empleo formal en IT. Quiero ser transparente: todavía no tengo experiencia laboral en QA. Lo que sí tengo es experiencia sosteniendo sistemas en uso, que es la otra cara del mismo trabajo.
+>
+> Desde octubre de 2025 trabajo en COTO Digital operando PDA y sistemas internos, registrando tickets y resolviendo fallas de impresoras y equipos para que el sector no se detenga. Antes, en Havanna, di asistencia técnica a las computadoras de los mozos y operé MAXIREST. En Bon Air administré el POS FUDO y reemplacé el registro manual por planillas con validaciones.
+>
+> Del lado técnico, desarrollé y mantengo AVENOR, una plataforma para comercios con back-end en FastAPI y PostgreSQL y front en Next.js, donde armé las pruebas E2E con Playwright verificando que cada flujo cerrara antes de publicar. También documento lo que construyo.
+>
+> Ese es el hábito que traigo a un equipo de QA: un ojo entrenado para detectar lo que falla antes de que falle, y constancia para dejarlo por escrito.
+>
+> Quedo a disposición para una entrevista cuando lo consideren oportuno. Puedo empezar de inmediato y me adapto a la modalidad presencial, híbrida o remota."
+
+- Versión corta (si el campo tiene límite): "Estudiante de Desarrollo de Software en UADE (promedio 8.67), buscando mi primer empleo formal en IT. Todavía no tengo experiencia en QA; sí tengo experiencia sosteniendo sistemas y periféricos en COTO Digital y Havanna, y armando pruebas E2E con Playwright en AVENOR, mi plataforma desplegada. Disponibilidad inmediata."
+- Si el aviso pide herramientas de IA: agregar **solo si es cierto** que las usa a diario ("uso herramientas de IA para armar casos de prueba y documentar"). No inventar.
+
 **Fecha de graduación estimada** (`¿Cuándo te recibís?`):
 > "Graduación estimada: finales de 2028. Actualmente curso la Tecnicatura Universitaria en Desarrollo de Software en UADE (promedio 8.67)."
 
