@@ -44,38 +44,55 @@ DISCARDED_FILE = REPORTS / "indeed-descartadas.json"
 # (búsqueda, ubicación) alineadas al foco del CV: soporte IT, QA/testing,
 # desarrollo junior, automatización y seguridad. Zona oeste incluida porque
 # los portales indexan mal Morón/Haedo/San Justo/Castelar.
-QUERIES: list[tuple[str, str]] = [
-    ("soporte tecnico", "Buenos Aires"),
-    ("soporte tecnico junior", "Buenos Aires"),
-    ("analista de soporte tecnico", "Buenos Aires"),
-    ("mesa de ayuda help desk", "Buenos Aires"),
-    ("help desk nivel 1", "Capital Federal"),
-    ("QA tester", "Buenos Aires"),
-    ("QA analyst junior", "Buenos Aires"),
-    ("testing manual junior", "Buenos Aires"),
-    ("desarrollador junior", "Buenos Aires"),
-    ("desarrollador python junior", "Buenos Aires"),
-    ("desarrollador frontend junior", "Buenos Aires"),
-    ("desarrollador java junior", "Buenos Aires"),
-    ("analista de sistemas", "Buenos Aires"),
-    ("analista funcional junior", "Buenos Aires"),
-    ("trainee tecnologia", "Buenos Aires"),
-    ("pasante sistemas informatica", "Buenos Aires"),
-    ("implementador sistemas", "Buenos Aires"),
-    ("soporte tecnico", "Morón, Buenos Aires"),
-    ("soporte tecnico", "Castelar, Buenos Aires"),
-    ("soporte tecnico", "Haedo, Buenos Aires"),
-    ("soporte tecnico", "San Justo, Buenos Aires"),
-    ("soporte tecnico", "Ramos Mejía, Buenos Aires"),
-    ("soporte tecnico", "Ituzaingó, Buenos Aires"),
-    ("soporte IT", "Vicente López, Buenos Aires"),
-    ("soporte tecnico", "San Isidro, Buenos Aires"),
-    ("analista de sistemas", "Lanús, Buenos Aires"),
-    ("soporte tecnico", "Avellaneda, Buenos Aires"),
-    ("soporte tecnico junior", "Remoto"),
-    ("operador NOC monitoreo", "Buenos Aires"),
-    ("seguridad informatica junior", "Buenos Aires"),
+ZONAS = [
+    "Buenos Aires",
+    "Capital Federal",
+    "Morón, Buenos Aires",
+    "Castelar, Buenos Aires",
+    "Haedo, Buenos Aires",
+    "San Justo, Buenos Aires",
+    "Ramos Mejía, Buenos Aires",
+    "Ituzaingó, Buenos Aires",
+    "Merlo, Buenos Aires",
+    "San Miguel, Buenos Aires",
+    "Vicente López, Buenos Aires",
+    "San Isidro, Buenos Aires",
+    "Martínez, Buenos Aires",
+    "Lanús, Buenos Aires",
+    "Avellaneda, Buenos Aires",
+    "Lomas de Zamora, Buenos Aires",
+    "Quilmes, Buenos Aires",
+    "Remoto",
 ]
+
+TERMINOS = [
+    "soporte tecnico",
+    "help desk",
+    "mesa de ayuda",
+    "QA tester",
+    "desarrollador junior",
+    "analista de sistemas",
+    "trainee tecnologia",
+    "pasante sistemas",
+]
+
+QUERIES: list[tuple[str, str]] = (
+    [(t, z) for z in ZONAS for t in TERMINOS]
+    + [
+        ("soporte tecnico nivel 1", "Buenos Aires"),
+        ("soporte de aplicaciones", "Buenos Aires"),
+        ("implementador sistemas", "Buenos Aires"),
+        ("capacitador sistemas", "Buenos Aires"),
+        ("testing manual junior", "Buenos Aires"),
+        ("QA automation", "Buenos Aires"),
+        ("desarrollador python", "Buenos Aires"),
+        ("desarrollador frontend", "Buenos Aires"),
+        ("primer empleo tecnologia", "Buenos Aires"),
+        ("sin experiencia sistemas", "Buenos Aires"),
+        ("empleo para estudiantes", "Buenos Aires"),
+        ("seguridad informatica junior", "Buenos Aires"),
+    ]
+)
 
 EXPIRED_MARKERS = (
     "caducó",
