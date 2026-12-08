@@ -72,7 +72,13 @@ funciona es el crawler de Exa, que sí entra al SERP con filtro de fecha:
 python3 scripts/indeed.py                 # barrido del perfil, últimos 3 días
 python3 scripts/indeed.py --fresh 7       # última semana
 python3 scripts/indeed.py --check URL     # ¿sigue abierto? ¿ya postulé?
+python3 scripts/indeed_landing.py         # landings SEO: puesto x zona
 ```
+
+`indeed_landing.py` usa las páginas `q-<puesto>-l-<zona>-empleos.html`, que
+`robots.txt` **sí** permite y que Exa crawlea sin problema. Cada landing trae
+expandido el aviso mejor rankeado para esa combinación; el script resuelve la
+URL real con el índice y verifica vigencia.
 
 Lee los `jk` de las tarjetas del SERP, abre cada aviso, marca **caducado** si la
 página dice "Este empleo caducó", y descarta lo que ya está en
