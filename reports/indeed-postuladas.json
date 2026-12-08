@@ -1,5 +1,5 @@
 {
- "note": "Avisos de Indeed a los que Facundo ya postulo. Cargado desde la sesion del 2026-12-05 (21 postulaciones). indeed.py los marca como YA POSTULADO.",
+ "note": "Avisos de Indeed a los que Facundo ya postulo. Cargado desde la tanda del 2026-12-05 y la del 2026-12-08. indeed.py los descarta.",
  "updated": "2026-12-08",
  "applied": [
   "0fe7b341ec871180",
@@ -9,9 +9,12 @@
   "19a7022e2134bd02",
   "23eaf17062241ac0",
   "25ec915cbab118dd",
+  "29f9264711ffdc23",
   "3d543b71ffd2eaf8",
+  "41b2299fe8db76a2",
   "43873d0fab1e5464",
   "46e5166367f8d827",
+  "52a7585023ca2096",
   "53f3b752869e17fb",
   "627abf9a46a7f3f4",
   "629018810af7a687",
@@ -33,6 +36,7 @@
   "e4ce41d0c699b108",
   "e578573804ec04ed",
   "ebb420ec0fe4bfec",
+  "f356cc543b69a7eb",
   "f8969f2a8a031bdc"
  ]
 }

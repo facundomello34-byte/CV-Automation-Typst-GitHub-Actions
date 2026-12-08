@@ -39,31 +39,42 @@ ROOT = Path(__file__).resolve().parent.parent
 REPORTS = ROOT / "reports"
 API = "https://api.exa.ai"
 APPLIED_FILE = REPORTS / "indeed-postuladas.json"
+DISCARDED_FILE = REPORTS / "indeed-descartadas.json"
 
 # (búsqueda, ubicación) alineadas al foco del CV: soporte IT, QA/testing,
 # desarrollo junior, automatización y seguridad. Zona oeste incluida porque
 # los portales indexan mal Morón/Haedo/San Justo/Castelar.
 QUERIES: list[tuple[str, str]] = [
+    ("soporte tecnico", "Buenos Aires"),
     ("soporte tecnico junior", "Buenos Aires"),
     ("analista de soporte tecnico", "Buenos Aires"),
     ("mesa de ayuda help desk", "Buenos Aires"),
-    ("QA tester junior", "Buenos Aires"),
-    ("QA automation junior", "Buenos Aires"),
+    ("help desk nivel 1", "Capital Federal"),
+    ("QA tester", "Buenos Aires"),
+    ("QA analyst junior", "Buenos Aires"),
+    ("testing manual junior", "Buenos Aires"),
     ("desarrollador junior", "Buenos Aires"),
     ("desarrollador python junior", "Buenos Aires"),
     ("desarrollador frontend junior", "Buenos Aires"),
-    ("analista de sistemas junior", "Buenos Aires"),
-    ("devops trainee", "Buenos Aires"),
-    ("soporte tecnico", "Morón, Buenos Aires"),
-    ("soporte tecnico", "Castelar, Buenos Aires"),
-    ("analista de sistemas", "San Justo, Buenos Aires"),
-    ("soporte tecnico junior", "Remoto"),
+    ("desarrollador java junior", "Buenos Aires"),
+    ("analista de sistemas", "Buenos Aires"),
+    ("analista funcional junior", "Buenos Aires"),
     ("trainee tecnologia", "Buenos Aires"),
     ("pasante sistemas informatica", "Buenos Aires"),
-    ("soporte IT", "Haedo, Buenos Aires"),
-    ("QA", "Morón, Buenos Aires"),
-    ("analista funcional junior", "Buenos Aires"),
+    ("implementador sistemas", "Buenos Aires"),
+    ("soporte tecnico", "Morón, Buenos Aires"),
+    ("soporte tecnico", "Castelar, Buenos Aires"),
+    ("soporte tecnico", "Haedo, Buenos Aires"),
+    ("soporte tecnico", "San Justo, Buenos Aires"),
+    ("soporte tecnico", "Ramos Mejía, Buenos Aires"),
+    ("soporte tecnico", "Ituzaingó, Buenos Aires"),
+    ("soporte IT", "Vicente López, Buenos Aires"),
+    ("soporte tecnico", "San Isidro, Buenos Aires"),
+    ("analista de sistemas", "Lanús, Buenos Aires"),
+    ("soporte tecnico", "Avellaneda, Buenos Aires"),
+    ("soporte tecnico junior", "Remoto"),
     ("operador NOC monitoreo", "Buenos Aires"),
+    ("seguridad informatica junior", "Buenos Aires"),
 ]
 
 EXPIRED_MARKERS = (
@@ -130,10 +141,21 @@ def applied_ids() -> set[str]:
         return set()
 
 
-def serp_url(query: str, where: str, fresh: int) -> str:
+def discarded_ids() -> set[str]:
+    """Avisos ya evaluados y descartados por filtro duro."""
+    if not DISCARDED_FILE.is_file():
+        return set()
+    try:
+        return set(json.loads(DISCARDED_FILE.read_text()).get("discarded", {}))
+    except json.JSONDecodeError:
+        return set()
+
+
+def serp_url(query: str, where: str, fresh: int, start: int = 0) -> str:
     return (
         f"https://ar.indeed.com/jobs?q={quote_plus(query)}"
         f"&l={quote_plus(where)}&radius=25&fromage={fresh}"
+        + (f"&start={start}" if start else "")
     )
 
 
@@ -144,10 +166,10 @@ def cards_from_text(text: str) -> dict[str, dict]:
     orden que el texto. Se usa solo para el resumen; el título y la descripción
     definitivos salen de la página del aviso.
     """
-    blocks = re.split(r"\n(?=- ### )", text)
+    blocks = re.split(r"\n(?=- ### |##### )", text)
     out: dict[str, dict] = {}
     for block in blocks:
-        m = re.match(r"- ### (.+)", block.strip())
+        m = re.match(r"(?:- ### |##### )(.+)", block.strip())
         if not m:
             continue
         title = m.group(1).strip()
@@ -163,12 +185,13 @@ def cards_from_text(text: str) -> dict[str, dict]:
     return out
 
 
-def scan_serps(key: str, pairs: list[tuple[str, str]], fresh: int) -> list[dict]:
+def scan_serps(key: str, pairs: list[tuple[str, str]], fresh: int, pages: int = 1) -> list[dict]:
     """Crawlea los SERP y devuelve los avisos con su `jk`, en orden."""
     found: dict[str, dict] = {}
-    for i in range(0, len(pairs), 5):
-        batch = pairs[i : i + 5]
-        urls = [serp_url(q, w, fresh) for q, w in batch]
+    targets = [(q, w, (p - 1) * 10) for q, w in pairs for p in range(1, pages + 1)]
+    for i in range(0, len(targets), 5):
+        batch = targets[i : i + 5]
+        urls = [serp_url(q, w, fresh, s) for q, w, s in batch]
         res = post(key, "/contents", {"ids": urls, "text": {"maxCharacters": 8000}, "extras": {"links": 40}})
         for item in res.get("results", []):
             serp = item.get("url", "")
@@ -201,6 +224,49 @@ def scan_serps(key: str, pairs: list[tuple[str, str]], fresh: int) -> list[dict]
     return list(found.values())
 
 
+def scan_index(key: str, pairs: list[tuple[str, str]], limit: int = 25) -> list[dict]:
+    """Descubre avisos vía el índice de Exa (devuelve URLs de viewjob reales).
+
+    Es más confiable que parsear el SERP: Indeed a veces renderiza una sola
+    tarjeta sin links `rc/clk`, y el parser se queda sin ids.
+    """
+    found: dict[str, dict] = {}
+    for query, where in pairs:
+        q = f"site:ar.indeed.com {query} {where}"
+        res = post(
+            key,
+            "/search",
+            {
+                "query": q,
+                "includeDomains": ["ar.indeed.com"],
+                "numResults": limit,
+                "type": "auto",
+                "contents": {"text": {"maxCharacters": 900}},
+            },
+        )
+        if "results" not in res:
+            print(f"  ! índice {query}: {res.get('error')}", file=sys.stderr)
+            continue
+        for item in res["results"]:
+            url = (item.get("url") or "").split("&vjs=")[0].split("&from=")[0]
+            jk = jk_of(url)
+            if not jk or "viewjob" not in url and "/job/" not in url:
+                continue
+            if jk in found:
+                found[jk]["queries"].append(query)
+                continue
+            found[jk] = {
+                "jk": jk,
+                "url": f"https://ar.indeed.com/viewjob?jk={jk}",
+                "title": (item.get("title") or "").split(" - ")[0].strip(),
+                "company": "",
+                "location": where,
+                "snippet": re.sub(r"\s+", " ", item.get("text") or "")[:200],
+                "queries": [query],
+            }
+    return list(found.values())
+
+
 def check(key: str, urls: list[str]) -> dict[str, dict]:
     """Trae el contenido vivo de cada aviso y detecta si caducó."""
     result: dict[str, dict] = {}
@@ -226,9 +292,10 @@ def check(key: str, urls: list[str]) -> dict[str, dict]:
 
 def md_report(cands: list[dict], checks: dict[str, dict], out: Path, fresh: int) -> None:
     applied = applied_ids()
+    discarded = discarded_ids()
     live = [c for c in cands if checks.get(c["url"], {}).get("expired") is False]
     dead = [c for c in cands if checks.get(c["url"], {}).get("expired") is True]
-    fresh_ones = [c for c in live if c["jk"] not in applied]
+    fresh_ones = [c for c in live if c["jk"] not in applied and c["jk"] not in discarded]
     already = [c for c in live if c["jk"] in applied]
 
     lines = [
@@ -265,6 +332,8 @@ def main() -> None:
     ap.add_argument("--query", action="append", help="búsqueda extra (repetible)")
     ap.add_argument("--where", default="Buenos Aires", help="ubicación para --query")
     ap.add_argument("--fresh", type=int, default=3, help="antigüedad máxima en días (fromage)")
+    ap.add_argument("--pages", type=int, default=1, help="páginas del SERP por búsqueda (10 avisos c/u)")
+    ap.add_argument("--mode", choices=["serp", "index", "both"], default="both", help="fuente de descubrimiento")
     ap.add_argument("--check", nargs="+", help="solo verificar estas URLs")
     ap.add_argument("--json", help="guardar el crudo en este archivo")
     args = ap.parse_args()
@@ -281,7 +350,14 @@ def main() -> None:
 
     pairs = QUERIES + [(q, args.where) for q in (args.query or [])]
     print(f"→ {len(pairs)} búsquedas, últimos {args.fresh} días…", file=sys.stderr)
-    cands = scan_serps(key, pairs, args.fresh)
+    cands: dict[str, dict] = {}
+    if args.mode in ("serp", "both"):
+        for c in scan_serps(key, pairs, args.fresh, args.pages):
+            cands[c["jk"]] = c
+    if args.mode in ("index", "both"):
+        for c in scan_index(key, pairs):
+            cands.setdefault(c["jk"], c)
+    cands = list(cands.values())
     print(f"→ {len(cands)} avisos en el SERP; verificando en vivo…", file=sys.stderr)
 
     checks = check(key, [c["url"] for c in cands])
@@ -291,7 +367,7 @@ def main() -> None:
     if args.json:
         Path(args.json).write_text(json.dumps({"candidates": cands, "checks": checks}, ensure_ascii=False, indent=1))
 
-    applied = applied_ids()
+    applied = applied_ids() | discarded_ids()
     live = [c for c in cands if checks[c["url"]]["expired"] is False]
     dead = [c for c in cands if checks[c["url"]]["expired"] is True]
     fresh_ones = [c for c in live if c["jk"] not in applied]
