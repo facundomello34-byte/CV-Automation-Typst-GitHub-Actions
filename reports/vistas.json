@@ -1761,7 +1761,7 @@
       "title": "Analista QA Atomatización Fintech",
       "comp": "Claro Argentina",
       "date": "2026-12-06",
-      "score": 6,
+      "score": 5,
       "primera_vista": "2026-10-03"
     },
     "https://ar.linkedin.com/jobs/view/qa-engineer-at-randstad-argentina-4473170899": {
@@ -5324,7 +5324,7 @@
       "title": "Visual QA",
       "comp": "Monks",
       "date": "2026-12-03",
-      "score": 5,
+      "score": 4,
       "primera_vista": "2026-11-15"
     },
     "https://ar.linkedin.com/jobs/view/ai-red-team-tester-at-alignerr-4490076628": {
@@ -6156,15 +6156,15 @@
     "https://ar.linkedin.com/jobs/view/business-analyst-intern-at-red-hat-4490954140": {
       "title": "Business Analyst Intern",
       "comp": "Red Hat",
-      "date": "2026-11-17",
-      "score": 0,
+      "date": "2026-12-08",
+      "score": 2,
       "primera_vista": "2026-11-17"
     },
     "https://ar.linkedin.com/jobs/view/data-analyst-trainee-at-digitas-argentina-4490947626": {
       "title": "Data Analyst Trainee",
       "comp": "Digitas Argentina",
-      "date": "2026-11-16",
-      "score": 5,
+      "date": "2026-12-08",
+      "score": 7,
       "primera_vista": "2026-11-17"
     },
     "https://ar.linkedin.com/jobs/view/especialista-en-aplicaciones-e-implementaci%C3%B3n-it-laboratorio-cl%C3%ADnico-at-biom%C3%A9rieux-4491295456": {
@@ -7466,7 +7466,7 @@
       "title": "Product Support Specialist",
       "comp": "Abacum",
       "date": "2026-12-02",
-      "score": 5,
+      "score": 4,
       "primera_vista": "2026-12-03"
     },
     "https://ar.linkedin.com/jobs/view/service-desk-agent-portuguese-at-cognizant-4496675395": {
@@ -7606,7 +7606,7 @@
       "title": "Analista QA Automation",
       "comp": "SMS Sudamérica",
       "date": "2026-12-03",
-      "score": 5,
+      "score": 4,
       "primera_vista": "2026-12-04"
     },
     "https://ar.linkedin.com/jobs/view/intake-qa-coordinator-at-tort-experts-4498583028": {
@@ -7796,6 +7796,90 @@
       "comp": "DonWeb",
       "date": "2026-12-07",
       "score": 8,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-de-infraestructura-at-grupo-l-4498036837": {
+      "title": "Analista de infraestructura",
+      "comp": "Grupo L",
+      "date": "2026-12-07",
+      "score": 5,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-de-infraestructura-y-cloud-at-hanseatica-compa%C3%B1%C3%ADa-de-seguros-4496123952": {
+      "title": "Analista de Infraestructura y Cloud",
+      "comp": "Hanseatica Compañía de Seguros",
+      "date": "2026-12-04",
+      "score": 5,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/cloud-engineer-at-avature-4498512839": {
+      "title": "Cloud Engineer",
+      "comp": "Avature",
+      "date": "2026-12-04",
+      "score": 2,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/junior-forward-deployed-ai-engineer-business-consultant-remote-latin-america-at-fullstack-4497870047": {
+      "title": "Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America",
+      "comp": "FullStack",
+      "date": "2026-12-02",
+      "score": 5,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/junior-delivery-coordinator-at-trinetix-4499253542": {
+      "title": "Junior Delivery Coordinator",
+      "comp": "Trinetix",
+      "date": "2026-12-07",
+      "score": 7,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/software-engineer-in-test-at-agileengine-4500000047": {
+      "title": "Software Engineer in Test",
+      "comp": "AgileEngine",
+      "date": "2026-12-08",
+      "score": 2,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/manual-qa-analyst-shopify-remote-work-at-bairesdev-4498608495": {
+      "title": "Manual QA Analyst (Shopify) - Remote Work",
+      "comp": "BairesDev",
+      "date": "2026-12-07",
+      "score": 6,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/manual-qa-analyst-cypress-postman-remote-work-at-bairesdev-4498615073": {
+      "title": "Manual QA Analyst (Cypress & Postman) - Remote Work",
+      "comp": "BairesDev",
+      "date": "2026-12-07",
+      "score": 6,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/intake-qa-coordinator-at-tort-experts-4498908774": {
+      "title": "Intake Qa Coordinator",
+      "comp": "Tort Experts",
+      "date": "2026-12-05",
+      "score": 5,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/intake-qa-coordinator-at-tort-experts-4498900968": {
+      "title": "Intake Qa Coordinator",
+      "comp": "Tort Experts",
+      "date": "2026-12-05",
+      "score": 5,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/operario-a-de-control-de-calidad-at-randstad-argentina-4496107631": {
+      "title": "Operario/a de Control de Calidad",
+      "comp": "Randstad Argentina",
+      "date": "2026-12-04",
+      "score": 4,
+      "primera_vista": "2026-12-08"
+    },
+    "https://ar.linkedin.com/jobs/view/pasant%C3%ADa-laboral-research-and-development-at-deinsa-global-4499041098": {
+      "title": "Pasantía Laboral / Research and Development",
+      "comp": "DEINSA GLOBAL",
+      "date": "2026-12-07",
+      "score": 7,
       "primera_vista": "2026-12-08"
     }
   },
