@@ -42,6 +42,8 @@ Cada cambio se compila automáticamente con **GitHub Actions** y se publica en
 | `estado-busqueda.md` | Estado vivo de la búsqueda + checklist + respuestas para formularios |
 | `reports/`           | Digest diario automático de ofertas de empleo |
 | `scripts/jobs.sh`    | Script del digest diario de ofertas (LinkedIn + Exa) |
+| `scripts/indeed.py`  | Barrido de Indeed AR + verificación en vivo de cada aviso (caducado / abierto / ya postulado) |
+| `reports/indeed-postuladas.json` | IDs de avisos de Indeed a los que ya se postuló — `indeed.py` los descarta |
 | `*.svg`              | Iconos (email, teléfono, GitHub, LinkedIn…)  |
 | `.pi/voice.md`       | Perfil de voz de las cartas (leer antes de redactar) |
 | `.pi/skills/humanizar-textos/` | Skill para limpiar y puntuar un texto antes de enviarlo |
@@ -60,6 +62,21 @@ bash scripts/jobs.sh --days 7 --commit "🤖 Digest laboral $(date -u +%F)"
 Genera `reports/jobs-latest.md` con ofertas junior (DevOps, Cloud, SRE, Soporte
 IT) de LinkedIn y boards argentinos (Bumeran, Computrabajo, etc.). Otras
 búsquedas (QA, trainee, dev) se hacen con la skill web-search en la sesión.
+
+### Indeed (fetch directo bloqueado)
+
+`ar.indeed.com` responde 403/401 a cualquier request directo. El camino que
+funciona es el crawler de Exa, que sí entra al SERP con filtro de fecha:
+
+```bash
+python3 scripts/indeed.py                 # barrido del perfil, últimos 3 días
+python3 scripts/indeed.py --fresh 7       # última semana
+python3 scripts/indeed.py --check URL     # ¿sigue abierto? ¿ya postulé?
+```
+
+Lee los `jk` de las tarjetas del SERP, abre cada aviso, marca **caducado** si la
+página dice "Este empleo caducó", y descarta lo que ya está en
+`reports/indeed-postuladas.json`. Deja `reports/indeed-<fecha>.md`.
 
 ## Una sola interfaz
 
