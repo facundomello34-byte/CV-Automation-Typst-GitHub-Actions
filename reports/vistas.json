@@ -2404,8 +2404,8 @@
     "https://ar.linkedin.com/jobs/view/qa-analyst-jr-at-mrm-4346644135": {
       "title": "QA Analyst Jr",
       "comp": "MRM",
-      "date": "2026-11-24",
-      "score": 9,
+      "date": "2026-12-16",
+      "score": 11,
       "primera_vista": "2026-10-12"
     },
     "https://ar.linkedin.com/jobs/view/functional-tester-at-epam-systems-4477290301": {
@@ -6765,8 +6765,8 @@
     "https://ar.linkedin.com/jobs/view/support-engineer-l2-5-ivvq-%E2%86%92-support-at-thales-4494612950": {
       "title": "Support Engineer L2.5 (IVVQ → Support)",
       "comp": "Thales",
-      "date": "2026-11-25",
-      "score": 4,
+      "date": "2026-12-16",
+      "score": 6,
       "primera_vista": "2026-11-25"
     },
     "https://ar.linkedin.com/jobs/view/soporte-t%C3%A9cnico-onsite-at-intellihelp-4493039527": {
@@ -8005,7 +8005,7 @@
       "title": "Product Analyst – Integraciones",
       "comp": "Mendel",
       "date": "2026-12-11",
-      "score": 1,
+      "score": 0,
       "primera_vista": "2026-12-11"
     },
     "https://ar.linkedin.com/jobs/view/pool-de-talento-bell-boy-buenos-aires-argentina-at-minor-hotels-europe-and-americas-4498827243": {
@@ -8405,6 +8405,97 @@
       "comp": "ThinkBig HR - Recruiting experto",
       "date": "2026-12-11",
       "score": 3,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/devops-engineer-at-e-solutions-4499446745": {
+      "title": "DevOps Engineer",
+      "comp": "E-Solutions",
+      "date": "2026-12-16",
+      "score": 4,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/site-reliability-engineer-id100076-at-agileengine-4501499173": {
+      "title": "Site Reliability Engineer ID100076",
+      "comp": "AgileEngine",
+      "date": "2026-12-14",
+      "score": 3,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/site-reliability-engineer-id100076-at-agileengine-4501495400": {
+      "title": "Site Reliability Engineer ID100076",
+      "comp": "AgileEngine",
+      "date": "2026-12-14",
+      "score": 3,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/operador-de-mesa-de-ayuda-y-monitoreo-jr-%E2%80%93-caba-at-novatium-consulting-outsourcing-4503267205": {
+      "title": "Operador de Mesa de Ayuda y Monitoreo Jr. – CABA.",
+      "comp": "Novatium - Consulting & Outsourcing",
+      "date": "2026-12-16",
+      "score": 11,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-it-operativo-application-support-at-stefanini-latam-4501487585": {
+      "title": "Analista IT Operativo / Application Support",
+      "comp": "Stefanini LATAM",
+      "date": "2026-12-15",
+      "score": 9,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/dynamics-365-admin-support-role-at-software-mind-4502148484": {
+      "title": "Dynamics 365 Admin Support Role",
+      "comp": "Software Mind",
+      "date": "2026-12-16",
+      "score": 6,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/superintendente-t%C3%A9cnico-at-adecco-4501166716": {
+      "title": "Superintendente técnico",
+      "comp": "Adecco",
+      "date": "2026-12-16",
+      "score": 6,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/software-engineer-hrsd-l3-support-at-software-mind-4501182779": {
+      "title": "Software Engineer HRSD L3 Support",
+      "comp": "Software Mind",
+      "date": "2026-12-16",
+      "score": 6,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-de-performance-junior-at-main-clue-4503219057": {
+      "title": "Analista de Performance Junior",
+      "comp": "Main Clue",
+      "date": "2026-12-16",
+      "score": 7,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/mucama-de-pisos-eventual-hotel-madero-at-senda-management-group-4500754522": {
+      "title": "Mucama de Pisos eventual - Hotel Madero",
+      "comp": "Senda Management Group",
+      "date": "2026-12-15",
+      "score": 2,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-customer-fulfillment-boulogne-req202610622-eventual-at-manpower-argentina-4502776625": {
+      "title": "Analista Customer Fulfillment (Boulogne) - Req202610622 - Eventual.",
+      "comp": "Manpower Argentina",
+      "date": "2026-12-15",
+      "score": 2,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/quality-assurance-analyst-at-baufest-4503233611": {
+      "title": "Quality Assurance Analyst",
+      "comp": "Baufest",
+      "date": "2026-12-16",
+      "score": 5,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/linux-support-engineer-l1%E2%80%93l3-at-mps-group-llc-4502103328": {
+      "title": "Linux Support Engineer (L1–L3)",
+      "comp": "MPS Group LLC",
+      "date": "2026-12-16",
+      "score": 9,
       "primera_vista": "2026-12-16"
     }
   },
