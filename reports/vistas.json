@@ -2468,7 +2468,7 @@
       "title": "Client Support Analyst",
       "comp": "Kainos",
       "date": "2026-12-12",
-      "score": 5,
+      "score": 4,
       "primera_vista": "2026-10-13"
     },
     "https://ar.linkedin.com/jobs/view/industrial-end-user-support-specialist-at-yel-solutions-4475976529": {
@@ -4441,8 +4441,8 @@
     "https://ar.linkedin.com/jobs/view/l2-support-engineer-at-valtech-4486884769": {
       "title": "L2 Support Engineer",
       "comp": "Valtech",
-      "date": "2026-11-24",
-      "score": 4,
+      "date": "2026-12-15",
+      "score": 6,
       "primera_vista": "2026-11-07"
     },
     "https://ar.linkedin.com/jobs/view/software-engineer-program-early-careers-april-2027-at-jpmorganchase-4486841739": {
@@ -6423,7 +6423,7 @@
       "title": "Hyper-V DevOps Engineer",
       "comp": "JPMorganChase",
       "date": "2026-12-12",
-      "score": 3,
+      "score": 2,
       "primera_vista": "2026-11-20"
     },
     "https://ar.linkedin.com/jobs/view/devops-engineer-at-msp-consultora-rrhh-4491956190": {
@@ -7116,7 +7116,7 @@
       "title": "Informatics Technical Specialist I (ITS)",
       "comp": "Abbott",
       "date": "2026-12-11",
-      "score": 1,
+      "score": 0,
       "primera_vista": "2026-11-27"
     },
     "https://ar.linkedin.com/jobs/view/camarero-a-eventual-hotel-madero-at-senda-management-group-4494210566": {
@@ -8018,8 +8018,8 @@
     "https://ar.linkedin.com/jobs/view/analista-de-qa-at-universia-argentina-4501080288": {
       "title": "Analista de QA",
       "comp": "Universia Argentina",
-      "date": "2026-12-11",
-      "score": 4,
+      "date": "2026-12-15",
+      "score": 6,
       "primera_vista": "2026-12-11"
     },
     "https://ar.linkedin.com/jobs/view/qa-engineer-automation-manual-testing-at-bridgenext-4499710430": {
@@ -8124,7 +8124,7 @@
       "title": "Assistant - Workplace IT Services",
       "comp": "TMF Group",
       "date": "2026-12-11",
-      "score": 1,
+      "score": 0,
       "primera_vista": "2026-12-12"
     },
     "https://ar.linkedin.com/jobs/view/analista-de-soporte-de-aplicaciones-l1-l2-nocturno-at-concentrix-4496803133": {
@@ -8271,7 +8271,7 @@
       "title": "Analista de soporte para TI",
       "comp": "Randstad Argentina",
       "date": "2026-12-12",
-      "score": 5,
+      "score": 4,
       "primera_vista": "2026-12-14"
     },
     "https://ar.linkedin.com/jobs/view/t%C3%A9cnico-a-de-producto-redes-de-carga-para-veh%C3%ADculos-el%C3%A9ctricos-at-chargebox-net-4499568514": {
@@ -8327,8 +8327,85 @@
       "title": "Quality Assurance Engineer Ii - Argentina",
       "comp": "Capitolis",
       "date": "2026-12-14",
-      "score": 2,
+      "score": 1,
       "primera_vista": "2026-12-15"
+    },
+    "https://ar.linkedin.com/jobs/view/site-reliability-engineer-id100076-at-agileengine-4501494380": {
+      "title": "Site Reliability Engineer ID100076",
+      "comp": "AgileEngine",
+      "date": "2026-12-14",
+      "score": 3,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/site-reliability-engineer-id100076-at-agileengine-4501804023": {
+      "title": "Site Reliability Engineer ID100076",
+      "comp": "AgileEngine",
+      "date": "2026-12-14",
+      "score": 3,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/it-desktop-support-technician-l1-at-milestone-technologies-inc-4500736676": {
+      "title": "IT Desktop Support Technician L1",
+      "comp": "Milestone Technologies, Inc.",
+      "date": "2026-12-15",
+      "score": 6,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-mesa-de-ayuda-at-stefanini-latam-4501488658": {
+      "title": "Analista Mesa de Ayuda",
+      "comp": "Stefanini LATAM",
+      "date": "2026-12-15",
+      "score": 9,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/operations-technical-at-millicom-tigo-4502763523": {
+      "title": "Operations Technical",
+      "comp": "Millicom (Tigo)",
+      "date": "2026-12-15",
+      "score": 2,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/864bu-soporte-tecnico-it-gba-sur-y-caba-at-cona-consultores-srl-4502747483": {
+      "title": "864BU SOPORTE TECNICO IT | GBA SUR y CABA",
+      "comp": "Cona Consultores SRL",
+      "date": "2026-12-15",
+      "score": 6,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-it-at-stefanini-latam-4501497297": {
+      "title": "Analista IT",
+      "comp": "Stefanini LATAM",
+      "date": "2026-12-15",
+      "score": 5,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/manual-qa-analyst-shopify-remote-work-at-bairesdev-4501802550": {
+      "title": "Manual QA Analyst (Shopify) - Remote Work",
+      "comp": "BairesDev",
+      "date": "2026-12-15",
+      "score": 6,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-funcional-soporte-it-at-primary-4501840978": {
+      "title": "Analista Funcional/ Soporte IT",
+      "comp": "Primary",
+      "date": "2026-12-15",
+      "score": 6,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/analista-it-at-id-logistics-argentina-4500749688": {
+      "title": "Analista IT",
+      "comp": "ID Logistics Argentina",
+      "date": "2026-12-15",
+      "score": 2,
+      "primera_vista": "2026-12-16"
+    },
+    "https://ar.linkedin.com/jobs/view/administrador-de-aplicaciones-linux-unix-at-thinkbig-hr-recruiting-experto-4499507846": {
+      "title": "Administrador de Aplicaciones Linux/Unix",
+      "comp": "ThinkBig HR - Recruiting experto",
+      "date": "2026-12-11",
+      "score": 3,
+      "primera_vista": "2026-12-16"
     }
   },
   "postuladas": {
